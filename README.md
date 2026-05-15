@@ -90,5 +90,3 @@ npm run dev
 ```
 *The frontend application will run on http://localhost:3000*
 
-## 📜 License
-This project is proprietary and unlicensed.
